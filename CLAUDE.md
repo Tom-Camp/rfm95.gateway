@@ -15,16 +15,17 @@ This project uses `uv` for package management.
 ```bash
 uv run main.py        # Run the receiver
 uv add <package>      # Add a dependency
-uv sync               # Install dependencies from lockfile
+uv sync               # Install runtime dependencies from lockfile (use this on the Pi)
+uv sync --group dev   # Also install the dev tools (ruff, mypy, prek, commitizen)
 ```
 
-Pre-commit hooks (ruff, mypy, bandit, commitizen) run on commit. To run manually:
+Pre-commit hooks (ruff, mypy, commitizen) run on commit from the uv dev group, so run `uv sync --group dev` first. CI runs the same hooks. To run manually:
 
 ```bash
 uv run ruff check --fix .
 uv run ruff format .
 uv run mypy .
-pre-commit run --all-files
+uv run prek run --all-files
 ```
 
 Commit messages must follow [Conventional Commits](https://www.conventionalcommits.org/) (enforced by commitizen).
