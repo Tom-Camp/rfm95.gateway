@@ -1,6 +1,5 @@
 import sys
 import time
-
 from pathlib import Path
 
 import adafruit_rfm9x
@@ -9,19 +8,17 @@ import busio
 import digitalio
 import httpx
 import msgpack
-
 from loguru import logger
 from msgpack.exceptions import ExtraData, FormatError, OutOfData
-from settings import settings
 from tenacity import retry, stop_after_attempt, wait_exponential
+
+from settings import settings
 
 POLL_INTERVAL = 0.1
 
 
 def _log_retry(retry_state) -> None:
-    logger.warning(
-        f"POST failed (attempt {retry_state.attempt_number}): {retry_state.outcome.exception()}"
-    )
+    logger.warning(f"POST failed (attempt {retry_state.attempt_number}): {retry_state.outcome.exception()}")
 
 
 class LoraReceiver:
