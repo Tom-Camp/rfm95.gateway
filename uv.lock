@@ -8,19 +8,20 @@ resolution-markers = [
 
 [[package]]
 name = "adafruit-blinka"
-version = "9.1.0"
+version = "10.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "adafruit-circuitpython-typing" },
     { name = "adafruit-platformdetect" },
     { name = "adafruit-pureio" },
     { name = "binho-host-adapter" },
+    { name = "packaging" },
     { name = "pyftdi" },
     { name = "sysv-ipc", marker = "platform_machine != 'mips' and sys_platform == 'linux'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a6/43/1addb059d8e589799571718f4c6f7456a3112681c9f92442939d06f67605/adafruit_blinka-9.1.0.tar.gz", hash = "sha256:6d17122358d5f9c4a550eae4f78207ac4c239662236bb37fc646b9f4166e3248", size = 929886, upload-time = "2026-04-21T18:29:55.987Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/38/be6baa6fa86d61fc6a5a1752baf781c9fd7255157be7cf1e206e5685ce2d/adafruit_blinka-10.6.0.tar.gz", hash = "sha256:9e60c78333deaa44774346d448129e9e58039050cc26cc5b2efb8a1145353e88", size = 1101721, upload-time = "2026-12-21T20:24:59.145Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bb/97/17dac675981730d29b2d583de2aa0a9c2963d6c63f6bdc7eebf2711914ef/adafruit_blinka-9.1.0-py3-none-any.whl", hash = "sha256:6f617d4ebb7c2e14dfe1259c63f21df4a77d1b12d5efd92cf71ae4bf34d21b91", size = 1059892, upload-time = "2026-04-21T18:29:54.24Z" },
+    { url = "https://files.pythonhosted.org/packages/6c/d6/4bec8939bfcca290cf1bc7ea9b5ad19c2dafe02f6e1f69ddaec4811af1cc/adafruit_blinka-10.6.0-py3-none-any.whl", hash = "sha256:433568ef6a8741cb6cd343d1012be0f8f666bef8122e236a2432982586ba7bc0", size = 1101122, upload-time = "2026-12-21T20:24:57.975Z" },
 ]
 
 [[package]]
@@ -91,11 +92,11 @@ wheels = [
 
 [[package]]
 name = "adafruit-platformdetect"
-version = "3.88.0"
+version = "3.92.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/ef/92/3d991a9e322855be20c2df771b632ed81f1640b43a9969524765da23f4af/adafruit_platformdetect-3.88.0.tar.gz", hash = "sha256:dc2188ddb348bfd2a02a9533263294cc0f1762bd9f6b3b20866547d98820cd71", size = 49558, upload-time = "2026-02-24T19:01:07.066Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/67/82/ea37ef7f3982690f987ed186fc9c4151cef0478885c3d9ad6f2df86a224f/adafruit_platformdetect-3.92.0.tar.gz", hash = "sha256:fa47aee0ecdd4265b8f36d3bbc06c135f39d83d396fc6756537adbcd311d9a94", size = 56920, upload-time = "2026-12-30T17:47:25.771Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/29/c4/32572c051f1554d73633a802447321bff2a2332ef4210d47de807afd26c7/adafruit_platformdetect-3.88.0-py3-none-any.whl", hash = "sha256:69e694d80d551c6cb8e39f731e6ee0de1f135e64cffee0e2a665b1f9579c10d7", size = 26964, upload-time = "2026-02-24T19:01:05.646Z" },
+    { url = "https://files.pythonhosted.org/packages/44/45/bb5305893ca77eb3863e591e4f27041282b4d1ce5f03605136cc89d190eb/adafruit_platformdetect-3.92.0-py3-none-any.whl", hash = "sha256:276159b931575d75aa7f98d72b6c86012c89a5acbb99055d36d2abab2448db1b", size = 28735, upload-time = "2026-12-30T17:47:24.837Z" },
 ]
 
 [[package]]
